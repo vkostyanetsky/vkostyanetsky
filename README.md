@@ -45,7 +45,7 @@ There's also [Obsidian Templates](https://github.com/vkostyanetsky/ObsidianTempl
 🏢 **1C:Enterprise**
 
 - [RFQ](https://github.com/vkostyanetsky/RFQ) is an example of an external interface for 1C:Enterprise
-- [Request Rheostat](https://github.com/vkostyanetsky/RequestRheostat) shows a way to limit outgoing requests per second
+- 📦 [Request Rheostat](https://github.com/vkostyanetsky/RequestRheostat) shows a way to limit outgoing requests per second
 - [Scripts for 1C](https://github.com/vkostyanetsky/ScriptsFor1C) maintain 1C:Enterprise infobases
 - [Scripts for MSSQL Server](https://github.com/vkostyanetsky/ScriptsForMSSQLServer) manage 1C:Enterprise infobases that use MSSQL Server as their DBMS
 
