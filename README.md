@@ -23,7 +23,7 @@ Personal ones:
 - [My Images](https://github.com/vkostyanetsky/ObsidianMyImages) simplifies working with image collections
 - [My Inbox](https://github.com/vkostyanetsky/ObsidianMyInbox) keeps my inbox in sight
 
-There's also [Obsidian Templates](https://github.com/vkostyanetsky/ObsidianTemplates), a repo with examples of how to pull off various things inside an Obsidian vault.
+There's also [Vault Templates](https://github.com/vkostyanetsky/ObsidianVaultTemplates), a repo with examples of how to pull off various things inside an Obsidian vault.
 
 🔷 **VS Code Extensions**
 
